@@ -8,6 +8,14 @@ A (accesible), B (parcialmente accesible) y C (no accesible).
 - `dataset.csv`: 286 fotografías propias (A = 160, B = 80, C = 46).
 - `dataset_limpio.csv`: tras eliminar duplicados y completar datos faltantes.
 - `dataset_particionado.csv`: incluye la columna `conjunto` (entrenamiento_validacion o prueba).
+- `Análisis_EDA.ipynb`: análisis exploratorio y partición (Python, Pandas, Matplotlib; Google Colab).
+- `dataset_limpio.csv`: 286 fotografías tras limpieza (sin duplicados; fecha y hora faltantes completadas).
+- `dataset_particionado_v2.csv`: 267 fotografías (sin 19 de origen dudoso) con la columna `conjunto`
+  (entrenamiento_validacion, prueba o reserva_sin_usar).
+- `predicciones_prueba.csv`: predicciones del modelo sobre 30 fotografías de prueba
+  (la matriz de confusión del documento usa 28, tras retirar 2 de origen dudoso).
+- `plantilla_kappa.csv`: 40 fotografías etiquetadas por un etiquetador asistido por IA, para el kappa de Cohen.
+- `requirements.txt`: librerías necesarias.
 
 ## Fotografías
 - Dataset completo: https://drive.google.com/file/d/1DBjSSRU2HUCjAo-R1fQ6Odlv3_gO-On1/view?usp=sharing
