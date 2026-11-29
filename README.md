@@ -1,4 +1,37 @@
-# Dataset-veredas-Lima
-Fotografías del dataset: https://drive.google.com/file/d/16VaXMMfc7zsTL3gs4b1qsBnY22G7PWbs/view?usp=drive_link (Nota: se omite el archivo "X_WEB_NO_CLASIFICABLE" y el dataset.csv)
+# Dataset de veredas de Lima Metropolitana
 
-Fotografías del dataset en partición hecha con google colab: https://drive.google.com/file/d/13RLLtqOA-X_IhoyczNQjrUSH86pFn_cW/view?usp=sharing
+Clasificación de accesibilidad de veredas a partir de fotografías, en tres categorías:
+A (accesible), B (parcialmente accesible) y C (no accesible).
+
+## Archivos del repositorio
+- `Análisis_EDA.ipynb`: análisis exploratorio (Python, Pandas y Matplotlib en Google Colab).
+- `dataset.csv`: 286 fotografías propias (A = 160, B = 80, C = 46).
+- `dataset_limpio.csv`: tras eliminar duplicados y completar datos faltantes.
+- `dataset_particionado.csv`: incluye la columna `conjunto` (entrenamiento_validacion o prueba).
+
+## Fotografías
+- Dataset completo: https://drive.google.com/file/d/1DBjSSRU2HUCjAo-R1fQ6Odlv3_gO-On1/view?usp=sharing
+- Partición (entrenamiento/validación y prueba): https://drive.google.com/file/d/13RLLtqOA-X_IhoyczNQjrUSH86pFn_cW/view?usp=drive_link
+
+## Cómo ejecutar el código
+1. Entra a https://colab.research.google.com y abre el cuaderno:
+   Archivo > Abrir cuaderno > GitHub, y pega la URL de este repositorio.
+2. Descarga `dataset.csv` de este repositorio y súbelo al panel de archivos de Colab.
+3. Ejecuta las celdas en orden (Entorno de ejecución > Ejecutar todo).
+4. Para la partición, descarga también las fotografías desde el enlace de Drive,
+   súbelas a Colab y descomprímelas antes de ejecutar el cuaderno de partición.
+
+Requisitos (opcional, para uso local): `pip install pandas matplotlib numpy scikit-learn pillow`
+
+## Qué hace el análisis
+Responde: total de fotografías, cantidad por categoría, categoría minoritaria,
+imágenes duplicadas y datos faltantes. Proporción por categoría: p_c = n_c / N × 100 %.
+La partición separa ≈ 15 % para prueba, con bloques de captura completos en un solo
+conjunto para evitar fuga de datos.
+
+## Limitaciones
+- Las etiquetas son provisionales y están pendientes de validación (kappa de Cohen).
+- La columna `obstaculo_detectado` es descriptiva y no se usa para entrenar.
+
+## Autores
+Grupo N°3 – Universidad de Lima / Inteligencia Artificial Aplicada – 2026
