@@ -1,0 +1,287 @@
+﻿imagen,categoria,fecha,hora,block_id,carpeta_origen,archivo_original,estado_etiqueta,apta_entrenamiento,obstaculo_detectado,provincia,distrito_simulado,conjunto
+IMG001.jpg,A,2026-11-21,11:48:54,B001,Veredas normales,20261121_114854.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG002.jpg,A,2026-11-21,11:49:01,B001,Veredas normales,20261121_114901.heic,provisional,si,bicicleta,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG003.jpg,A,2026-11-21,11:49:09,B001,Veredas normales,20261121_114909.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG004.jpg,A,2026-11-21,11:49:18,B001,Veredas normales,20261121_114918.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG005.jpg,A,2026-11-21,11:49:41,B001,Veredas normales,20261121_114941.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG006.jpg,A,2026-11-21,11:49:49,B001,Veredas normales,20261121_114949.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG007.jpg,A,2026-11-21,11:49:54,B001,Veredas normales,20261121_114954.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG008.jpg,A,2026-11-21,11:50:03,B001,Veredas normales,20261121_115003.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG009.jpg,A,2026-11-21,11:50:23,B001,Veredas normales,20261121_115023.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG010.jpg,A,2026-11-21,11:50:32,B001,Veredas normales,20261121_115032.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG011.jpg,A,2026-11-21,11:50:39,B001,Veredas normales,20261121_115039.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG012.jpg,A,2026-11-21,11:50:43,B001,Veredas normales,20261121_115043.heic,provisional,si,tacho de basura,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG013.jpg,A,2026-11-21,11:50:50,B001,Veredas normales,20261121_115050.heic,provisional,si,ninguno,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG014.jpg,A,2026-11-21,11:52:45,B002,Veredas normales,20261121_115245.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG015.jpg,A,2026-11-21,11:53:01,B002,Veredas normales,20261121_115301.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG016.jpg,A,2026-11-21,11:53:14,B002,Veredas normales,20261121_115314.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG017.jpg,A,2026-11-21,11:53:25,B002,Veredas normales,20261121_115325.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG018.jpg,A,2026-11-21,11:53:29,B002,Veredas normales,20261121_115329.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG019.jpg,A,2026-11-21,11:53:40,B002,Veredas normales,20261121_115340.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG020.jpg,A,2026-11-21,11:53:47,B002,Veredas normales,20261121_115347.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG021.jpg,A,2026-11-21,11:53:53,B002,Veredas normales,20261121_115353.heic,provisional,si,desnivel entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG022.jpg,A,2026-11-21,11:54:08,B002,Veredas normales,20261121_115408.heic,provisional,si,desnivel entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG023.jpg,A,2026-11-21,11:54:15,B002,Veredas normales,20261121_115415.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG024.jpg,A,2026-11-21,11:54:20,B002,Veredas normales,20261121_115420.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG025.jpg,A,2026-11-21,11:54:31,B002,Veredas normales,20261121_115431.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG026.jpg,A,2026-11-21,11:54:39,B002,Veredas normales,20261121_115439.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG027.jpg,A,2026-11-21,11:54:47,B002,Veredas normales,20261121_115447.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG028.jpg,A,2026-11-21,11:55:06,B002,Veredas normales,20261121_115506.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG029.jpg,A,2026-11-21,11:56:13,B002,Veredas normales,20261121_115613.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG030.jpg,A,2026-11-21,11:56:19,B002,Veredas normales,20261121_115619.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG031.jpg,A,2026-11-21,11:56:27,B002,Veredas normales,20261121_115627.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG032.jpg,A,2026-11-21,11:56:34,B002,Veredas normales,20261121_115634.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG033.jpg,A,2026-11-21,11:56:44,B002,Veredas normales,20261121_115644.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG034.jpg,A,2026-11-21,11:56:50,B002,Veredas normales,20261121_115650.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG035.jpg,A,2026-11-21,11:56:57,B002,Veredas normales,20261121_115657.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG036.jpg,A,2026-11-21,11:57:06,B002,Veredas normales,20261121_115706.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG037.jpg,A,2026-11-21,11:57:14,B002,Veredas normales,20261121_115714.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG038.jpg,A,2026-11-21,11:57:18,B002,Veredas normales,20261121_115718.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG039.jpg,A,2026-11-21,11:57:28,B002,Veredas normales,20261121_115728.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG040.jpg,A,2026-11-21,11:57:33,B002,Veredas normales,20261121_115733.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG041.jpg,A,2026-11-21,11:57:40,B002,Veredas normales,20261121_115740.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG042.jpg,A,2026-11-21,11:57:44,B002,Veredas normales,20261121_115744.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG043.jpg,A,2026-11-21,11:57:48,B002,Veredas normales,20261121_115748.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG044.jpg,A,2026-11-21,11:57:56,B002,Veredas normales,20261121_115756.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG045.jpg,A,2026-11-21,11:57:59,B002,Veredas normales,20261121_115759.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG046.jpg,A,2026-11-21,11:58:03,B002,Veredas normales,20261121_115803.heic,provisional,si,bolsa de basura,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG047.jpg,A,2026-11-21,11:58:10,B002,Veredas normales,20261121_115810.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG048.jpg,A,2026-11-21,11:58:19,B002,Veredas normales,20261121_115819.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG049.jpg,A,2026-11-21,11:58:23,B002,Veredas normales,20261121_115823.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG050.jpg,A,2026-11-21,11:58:26,B002,Veredas normales,20261121_115826.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG051.jpg,A,2026-11-21,11:58:34,B002,Veredas normales,20261121_115834.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG052.jpg,A,2026-11-21,11:58:43,B002,Veredas normales,20261121_115843.heic,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG053.jpg,B,2026-11-21,11:59:05,B003,Veredas con obstaculos,20261121_115905.heic,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG054.jpg,B,2026-11-21,11:59:09,B003,Veredas con obstaculos,20261121_115909.heic,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG055.jpg,B,2026-11-21,11:59:25,B003,Veredas con obstaculos,20261121_115925.heic,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG056.jpg,B,2026-11-21,11:59:29,B003,Veredas con obstaculos,20261121_115929.heic,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG057.jpg,B,2026-11-21,11:59:58,B003,Veredas con obstaculos,20261121_115958.heic,provisional,si,adoquines sueltos o hundidos,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG058.jpg,B,2026-11-21,12:00:04,B003,Veredas con obstaculos,20261121_120004.heic,provisional,si,adoquines sueltos o hundidos,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG059.jpg,B,2026-11-21,12:00:11,B003,Veredas con obstaculos,20261121_120011.heic,provisional,si,adoquines sueltos o hundidos,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG060.jpg,B,2026-11-21,12:00:15,B003,Veredas con obstaculos,20261121_120015.heic,provisional,si,adoquines sueltos o hundidos,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG061.jpg,B,2026-11-21,12:01:14,B003,Veredas con obstaculos,20261121_120114.heic,provisional,si,adoquines sueltos o hundidos,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG062.jpg,B,2026-11-21,12:01:24,B003,Veredas con obstaculos,20261121_120124.heic,provisional,si,ninguno,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG063.jpg,B,2026-11-21,12:02:00,B003,Veredas con obstaculos,20261121_120200.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG064.jpg,B,2026-11-21,12:02:03,B003,Veredas con obstaculos,20261121_120203.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG065.jpg,B,2026-11-21,12:02:08,B003,Veredas con obstaculos,20261121_120208.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG066.jpg,B,2026-11-21,12:02:13,B003,Veredas con obstaculos,20261121_120213.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG067.jpg,B,2026-11-21,12:02:25,B003,Veredas con obstaculos,20261121_120225.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG068.jpg,B,2026-11-21,12:02:28,B003,Veredas con obstaculos,20261121_120228.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG069.jpg,B,2026-11-21,12:02:33,B003,Veredas con obstaculos,20261121_120233.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG070.jpg,B,2026-11-21,12:02:37,B003,Veredas con obstaculos,20261121_120237.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG071.jpg,B,2026-11-21,12:03:20,B003,Veredas con obstaculos,20261121_120320.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG072.jpg,B,2026-11-21,12:03:30,B003,Veredas con obstaculos,20261121_120330.heic,provisional,si,ninguno,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG073.jpg,B,2026-11-21,12:03:37,B003,Veredas con obstaculos,20261121_120337.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG074.jpg,B,2026-11-21,12:03:46,B003,Veredas con obstaculos,20261121_120346.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG075.jpg,B,2026-11-21,12:04:10,B003,Veredas con obstaculos,20261121_120410.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG076.jpg,B,2026-11-21,12:04:18,B003,Veredas con obstaculos,20261121_120418.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG077.jpg,B,2026-11-21,12:04:51,B003,Veredas con obstaculos,20261121_120451.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG078.jpg,B,2026-11-21,12:04:56,B003,Veredas con obstaculos,20261121_120456.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG079.jpg,B,2026-11-21,12:05:06,B003,Veredas con obstaculos,20261121_120506.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG080.jpg,B,2026-11-21,12:05:09,B003,Veredas con obstaculos,20261121_120509.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG081.jpg,B,2026-11-21,12:05:32,B003,Veredas con obstaculos,20261121_120532.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG082.jpg,B,2026-11-21,12:05:39,B003,Veredas con obstaculos,20261121_120539.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG083.jpg,B,2026-11-21,12:16:27,B004,Veredas con obstaculos,20261121_121627.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG084.jpg,B,2026-11-21,12:16:30,B004,Veredas con obstaculos,20261121_121630.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG085.jpg,B,2026-11-21,12:16:37,B004,Veredas con obstaculos,20261121_121637.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG086.jpg,B,2026-11-21,12:16:40,B004,Veredas con obstaculos,20261121_121640.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG087.jpg,B,2026-11-21,12:16:52,B004,Veredas con obstaculos,20261121_121652.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG088.jpg,B,2026-11-21,12:16:56,B004,Veredas con obstaculos,20261121_121656.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG089.jpg,B,2026-11-21,12:17:04,B004,Veredas con obstaculos,20261121_121704.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG090.jpg,B,2026-11-21,12:17:07,B004,Veredas con obstaculos,20261121_121707.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG091.jpg,B,2026-11-21,12:17:15,B004,Veredas con obstaculos,20261121_121715.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG092.jpg,B,2026-11-21,12:17:18,B004,Veredas con obstaculos,20261121_121718.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG093.jpg,B,2026-11-21,12:17:26,B004,Veredas con obstaculos,20261121_121726.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG094.jpg,B,2026-11-21,12:17:29,B004,Veredas con obstaculos,20261121_121729.heic,provisional,si,árbol / alcorque,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG095.jpg,B,2026-11-21,12:18:24,B004,Veredas con obstaculos,20261121_121824.heic,provisional,si,rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG096.jpg,B,2026-11-21,12:18:27,B004,Veredas con obstaculos,20261121_121827.heic,provisional,si,rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG097.jpg,B,2026-11-21,12:18:33,B004,Veredas con obstaculos,20261121_121833.heic,provisional,si,rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG098.jpg,B,2026-11-21,12:18:37,B004,Veredas con obstaculos,20261121_121837.heic,provisional,si,rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG099.jpg,B,2026-11-21,12:23:06,B005,Veredas con obstaculos,20261121_122306.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG100.jpg,B,2026-11-21,12:23:11,B005,Veredas con obstaculos,20261121_122311.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG101.jpg,B,2026-11-21,12:23:19,B005,Veredas con obstaculos,20261121_122319.heic,provisional,si,tapa de registro; superficie rota; cono de seguridad,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG102.jpg,B,2026-11-21,12:23:24,B005,Veredas con obstaculos,20261121_122324.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG103.jpg,C,2026-11-21,12:30:27,B006,Veredas no aptas,20261121_123027.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG104.jpg,C,2026-11-21,12:30:30,B006,Veredas no aptas,20261121_123030.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG105.jpg,C,2026-11-21,12:30:34,B006,Veredas no aptas,20261121_123034.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG106.jpg,C,2026-11-21,12:30:37,B006,Veredas no aptas,20261121_123037.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG107.jpg,C,2026-11-21,12:30:42,B006,Veredas no aptas,20261121_123042.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG108.jpg,C,2026-11-21,12:30:45,B006,Veredas no aptas,20261121_123045.heic,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG109.jpg,C,2026-11-21,12:31:06,B006,Veredas no aptas,20261121_123106.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG110.jpg,C,2026-11-21,12:31:09,B006,Veredas no aptas,20261121_123109.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG111.jpg,C,2026-11-21,12:31:13,B006,Veredas no aptas,20261121_123113.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG112.jpg,C,2026-11-21,12:31:21,B006,Veredas no aptas,20261121_123121.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG113.jpg,C,2026-11-21,17:30:46,B007,Veredas no aptas,20261121_173046.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG114.jpg,C,2026-11-21,17:30:48,B007,Veredas no aptas,20261121_173048.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG115.jpg,C,2026-11-21,17:32:02,B007,Veredas no aptas,20261121_173202.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG116.jpg,C,2026-11-21,17:32:05,B007,Veredas no aptas,20261121_173205.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG117.jpg,C,2026-11-21,17:32:11,B007,Veredas no aptas,20261121_173211.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG118.jpg,C,2026-11-21,17:32:15,B007,Veredas no aptas,20261121_173215.heic,provisional,si,tapa de registro; superficie rota,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG119.jpg,C,2026-11-21,17:35:27,B008,Veredas no aptas,20261121_173527.heic,provisional,si,tapa de alcantarilla; superficie rota,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG120.jpg,C,2026-11-21,17:35:31,B008,Veredas no aptas,20261121_173531.heic,provisional,si,tapa de alcantarilla; superficie rota,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG121.jpg,C,2026-11-21,17:36:50,B008,Veredas no aptas,20261121_173650.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG122.jpg,C,2026-11-21,17:36:53,B008,Veredas no aptas,20261121_173653.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG123.jpg,C,2026-11-21,17:36:57,B008,Veredas no aptas,20261121_173657.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG124.jpg,C,2026-11-21,17:37:00,B008,Veredas no aptas,20261121_173700.heic,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG125.jpg,A,2026-11-26,16:43:32,B009,Veredas gori,20261126_164332.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG126.jpg,A,2026-11-26,16:43:39,B009,Veredas gori,20261126_164339.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG127.jpg,A,2026-11-26,16:44:14,B009,Veredas gori,20261126_164414.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG128.jpg,A,2026-11-26,16:44:18,B009,Veredas gori,20261126_164418.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG129.jpg,A,2026-11-26,16:44:34,B009,Veredas gori,20261126_164434.heic,provisional,si,tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG130.jpg,A,2026-11-26,16:44:42,B009,Veredas gori,20261126_164442.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG131.jpg,A,2026-11-26,16:44:54,B009,Veredas gori,20261126_164454.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG132.jpg,A,2026-11-26,16:45:08,B009,Veredas gori,20261126_164508.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG133.jpg,A,2026-11-26,16:45:19,B009,Veredas gori,20261126_164519.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG134.jpg,A,2026-11-26,16:46:16,B009,Veredas gori,20261126_164616.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG135.jpg,A,2026-11-26,16:46:26,B009,Veredas gori,20261126_164626.heic,provisional,si,tapa de registro; grietas,Lima Metropolitana,Santiago de Surco,prueba
+IMG136.jpg,A,2026-11-26,16:46:32,B009,Veredas gori,20261126_164632.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG137.jpg,A,2026-11-26,16:46:39,B009,Veredas gori,20261126_164639.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG138.jpg,A,2026-11-26,16:46:44,B009,Veredas gori,20261126_164644.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG139.jpg,A,2026-11-26,16:46:49,B009,Veredas gori,20261126_164649.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG140.jpg,A,2026-11-26,16:46:54,B009,Veredas gori,20261126_164654.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG141.jpg,A,2026-11-26,16:47:00,B009,Veredas gori,20261126_164700.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG142.jpg,A,2026-11-26,16:47:10,B009,Veredas gori,20261126_164710.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG143.jpg,A,2026-11-26,16:47:27,B009,Veredas gori,20261126_164727.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG144.jpg,A,2026-11-26,16:47:33,B009,Veredas gori,20261126_164733.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG145.jpg,A,2026-11-26,16:47:43,B009,Veredas gori,20261126_164743.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG146.jpg,A,2026-11-26,16:47:53,B009,Veredas gori,20261126_164753.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG147.jpg,A,2026-11-26,16:48:12,B009,Veredas gori,20261126_164812.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG148.jpg,A,2026-11-26,16:48:20,B009,Veredas gori,20261126_164820.heic,provisional,si,tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG149.jpg,A,2026-11-26,16:48:33,B009,Veredas gori,20261126_164833.heic,provisional,si,cartel publicitario; tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG150.jpg,A,2026-11-26,16:48:42,B009,Veredas gori,20261126_164842.heic,provisional,si,tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG151.jpg,A,2026-11-26,16:48:51,B009,Veredas gori,20261126_164851.heic,provisional,si,tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG152.jpg,A,2026-11-26,16:48:58,B009,Veredas gori,20261126_164858.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG153.jpg,A,2026-11-26,16:49:06,B009,Veredas gori,20261126_164906.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG154.jpg,A,2026-11-26,16:49:15,B009,Veredas gori,20261126_164915.heic,provisional,si,tapa de registro,Lima Metropolitana,Santiago de Surco,prueba
+IMG155.jpg,A,2026-11-26,16:49:20,B009,Veredas gori,20261126_164920.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG156.jpg,A,2026-11-26,16:49:28,B009,Veredas gori,20261126_164928.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG157.jpg,A,2026-11-26,16:49:36,B009,Veredas gori,20261126_164936.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG158.jpg,A,2026-11-26,16:49:44,B009,Veredas gori,20261126_164944.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG159.jpg,A,2026-11-26,16:49:50,B009,Veredas gori,20261126_164950.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG160.jpg,A,2026-11-26,16:50:03,B009,Veredas gori,20261126_165003.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG161.jpg,A,2026-11-26,16:50:11,B009,Veredas gori,20261126_165011.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG162.jpg,A,2026-11-26,16:51:17,B009,Veredas gori,20261126_165117.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,Santiago de Surco,prueba
+IMG163.jpg,A,2026-11-26,16:52:02,B009,Veredas gori,20261126_165202.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG164.jpg,A,2026-11-26,16:52:10,B009,Veredas gori,20261126_165210.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,Santiago de Surco,prueba
+IMG165.jpg,A,2026-11-26,16:52:18,B009,Veredas gori,20261126_165218.heic,provisional,si,desnivel leve entre losas,Lima Metropolitana,Santiago de Surco,prueba
+IMG166.jpg,A,2026-11-26,16:52:36,B009,Veredas gori,20261126_165236.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG167.jpg,A,2026-11-26,16:52:44,B009,Veredas gori,20261126_165244.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG168.jpg,A,2026-11-26,16:52:54,B009,Veredas gori,20261126_165254.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG169.jpg,A,2026-11-26,16:53:02,B009,Veredas gori,20261126_165302.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG170.jpg,A,2026-11-26,16:53:09,B009,Veredas gori,20261126_165309.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG171.jpg,A,2026-11-26,16:53:18,B009,Veredas gori,20261126_165318.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG172.jpg,A,2026-11-26,16:53:24,B009,Veredas gori,20261126_165324.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG173.jpg,A,2026-11-26,16:53:36,B009,Veredas gori,20261126_165336.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG174.jpg,A,2026-11-26,16:53:43,B009,Veredas gori,20261126_165343.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG175.jpg,A,2026-11-26,16:53:57,B009,Veredas gori,20261126_165357.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG176.jpg,A,2026-11-26,16:54:14,B009,Veredas gori,20261126_165414.heic,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,prueba
+IMG262.jpg,A,Sin fecha,Sin hora,N01,Drive Accesibles,04e63dcb-14e6-4fdb-96cb-43a602e03c55.jpg,provisional,si,vereda angosta; vegetación,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG263.jpg,A,Sin fecha,Sin hora,N02,Drive Accesibles,16142b5c-440d-4b88-bce3-76100498f037.jpg,provisional,si,poste; vehículo estacionado,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG264.jpg,A,Sin fecha,Sin hora,N03,Drive Accesibles,4f91dd74-e15b-49a0-8309-127e73fd5407.jpg,provisional,si,vereda angosta; vegetación,Lima Metropolitana,Breña,entrenamiento_validacion
+IMG265.jpg,A,Sin fecha,Sin hora,N04,Drive Accesibles,IMG_4793.JPG,provisional,si,ninguno,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG266.jpg,A,Sin fecha,Sin hora,N05,Drive Accesibles,IMG_4794.JPG,provisional,si,"mobiliario urbano (buzón, hidrante, poste)",Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG267.jpg,A,Sin fecha,Sin hora,N06,Drive Accesibles,IMG_4795.JPG,provisional,si,ninguno,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG268.jpg,A,Sin fecha,Sin hora,N07,Drive Accesibles,IMG_4797.JPG,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG269.jpg,A,Sin fecha,Sin hora,N08,Drive Accesibles,IMG_4798.JPG,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG270.jpg,A,Sin fecha,Sin hora,N09,Drive Accesibles,IMG_4799.JPG,provisional,si,árbol / alcorque; bolardo,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG271.jpg,A,Sin fecha,Sin hora,N10,Drive Accesibles,IMG_4800.JPG,provisional,si,ninguno,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG272.jpg,A,Sin fecha,Sin hora,N11,Drive Accesibles,IMG_4810.JPG,provisional,si,ninguno,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG273.jpg,A,Sin fecha,Sin hora,N12,Drive Accesibles,IMG_4812.JPG,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG274.jpg,A,Sin fecha,Sin hora,N13,Drive Accesibles,IMG_4813.JPG,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG275.jpg,A,Sin fecha,Sin hora,N14,Drive Accesibles,IMG_4816.JPG,provisional,si,cartel publicitario; tapa de registro,Lima Metropolitana,Santiago de Surco,entrenamiento_validacion
+IMG276.jpg,A,2026-11-25,19:01:25,N15,Drive Accesibles,IMG_4740.HEIC,provisional,si,ninguno,Lima Metropolitana,Breña,entrenamiento_validacion
+IMG277.jpg,A,2026-11-25,19:04:58,N16,Drive Accesibles,IMG_4742.HEIC,provisional,si,cono de seguridad,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG278.jpg,A,2026-11-25,19:05:48,N16,Drive Accesibles,IMG_4743.HEIC,provisional,si,ninguno,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG279.jpg,A,2026-11-25,19:15:47,N17,Drive Accesibles,IMG_4748.HEIC,provisional,revisar (nocturna),vehículo estacionado; tapa de registro,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG280.jpg,A,2026-11-25,19:20:30,N18,Drive Accesibles,IMG_4751.HEIC,provisional,si,tapa de alcantarilla; vehículo estacionado,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG281.jpg,A,2026-11-25,19:29:31,N19,Drive Accesibles,IMG_4752.HEIC,provisional,si,escalones laterales,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG282.jpg,A,2026-11-25,19:33:08,N20,Drive Accesibles,IMG_4754.HEIC,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG283.jpg,A,2026-11-25,19:33:47,N20,Drive Accesibles,IMG_4755.HEIC,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG284.jpg,A,2026-11-25,19:33:56,N20,Drive Accesibles,IMG_4756.HEIC,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG285.jpg,A,2026-11-25,19:35:30,N21,Drive Accesibles,IMG_4757.HEIC,provisional,revisar (nocturna),tapa de registro,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG286.jpg,A,2026-11-25,19:35:56,N21,Drive Accesibles,IMG_4758.HEIC,provisional,revisar (nocturna),ninguno,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG287.jpg,A,2026-11-27,22:21:23,N22,Drive Accesibles,IMG_4829.HEIC,provisional,revisar (nocturna),escalones laterales; tapa de registro,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG288.jpg,A,2026-11-27,22:29:15,N23,Drive Accesibles,IMG_4833.HEIC,provisional,si,ninguno,Lima Metropolitana,Santiago de Surco,entrenamiento_validacion
+IMG289.jpg,A,2026-11-27,22:54:27,N24,Drive Accesibles,IMG_4838.HEIC,provisional,revisar (nocturna),vehículo estacionado,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG290.jpg,A,2026-11-28,16:37:02,N25,Drive Accesibles,IMG_4876(1).HEIC,provisional,si,ninguno,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG291.jpg,A,2026-11-28,16:40:13,N26,Drive Accesibles,IMG_4885.HEIC,provisional,si,poste,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG292.jpg,A,2026-11-28,16:48:50,N27,Drive Accesibles,IMG_4901.HEIC,provisional,si,poste,Lima Metropolitana,Miraflores,entrenamiento_validacion
+IMG293.jpg,C,Sin fecha,Sin hora,N28,Drive Inaccesible,IMG_4796.JPG,provisional,si,grietas / superficie deteriorada; piedras; vegetación,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG294.jpg,C,Sin fecha,Sin hora,N29,Drive Inaccesible,IMG_4802.JPG,provisional,si,hueco o tramo de vereda roto,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG295.jpg,C,Sin fecha,Sin hora,N30,Drive Inaccesible,IMG_4804.JPG,provisional,si,hueco o tramo de vereda roto; bolsa de basura; árbol / alcorque,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG296.jpg,C,Sin fecha,Sin hora,N31,Drive Inaccesible,IMG_4805.JPG,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Magdalena del Mar,entrenamiento_validacion
+IMG297.jpg,C,Sin fecha,Sin hora,N32,Drive Inaccesible,IMG_4806.JPG,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG298.jpg,C,Sin fecha,Sin hora,N33,Drive Inaccesible,IMG_4807.JPG,provisional,si,hueco o tramo de vereda roto; basura,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG299.jpg,C,Sin fecha,Sin hora,N34,Drive Inaccesible,IMG_4808.JPG,provisional,si,agua estancada; grietas / superficie deteriorada,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG300.jpg,C,Sin fecha,Sin hora,N35,Drive Inaccesible,IMG_4809.JPG,provisional,si,losa levantada o fracturada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG301.jpg,C,Sin fecha,Sin hora,N36,Drive Inaccesible,IMG_4811.JPG,provisional,si,ninguno,Lima Metropolitana,Miraflores,entrenamiento_validacion
+IMG302.jpg,C,Sin fecha,Sin hora,N37,Drive Inaccesible,IMG_4814.JPG,provisional,si,cono de seguridad; hueco o tramo de vereda roto,Lima Metropolitana,Breña,entrenamiento_validacion
+IMG303.jpg,C,Sin fecha,Sin hora,N38,Drive Inaccesible,IMG_4815.JPG,provisional,si,hueco o tramo de vereda roto; poste,Lima Metropolitana,Jesús María,prueba
+IMG304.jpg,C,2026-11-25,18:59:49,N39,Drive Inaccesible,IMG_4739.HEIC,provisional,si,poste,Lima Metropolitana,Barranco,entrenamiento_validacion
+IMG305.jpg,C,2026-11-25,19:08:02,N40,Drive Inaccesible,IMG_4745.HEIC,provisional,si,poste,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG306.jpg,C,2026-11-25,19:17:09,N41,Drive Inaccesible,IMG_4749.HEIC,provisional,revisar (nocturna),vehículo estacionado,Lima Metropolitana,San Miguel,prueba
+IMG307.jpg,C,2026-11-25,19:17:22,N41,Drive Inaccesible,IMG_4750.HEIC,provisional,revisar (nocturna),vehículo estacionado,Lima Metropolitana,San Miguel,prueba
+IMG308.jpg,C,2026-11-25,20:14:51,N42,Drive Inaccesible,IMG_4764.HEIC,provisional,si,cartel publicitario; cono de seguridad,Lima Metropolitana,San Miguel,entrenamiento_validacion
+IMG309.jpg,C,2026-11-27,22:41:52,N43,Drive Inaccesible,IMG_4836.HEIC,provisional,si,poste; bolsa de basura; vehículo estacionado; tapa de alcantarilla,Lima Metropolitana,Santiago de Surco,entrenamiento_validacion
+IMG310.jpg,C,2026-11-27,22:44:26,N44,Drive Inaccesible,IMG_4837.HEIC,provisional,si,poste; vegetación,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG311.jpg,C,2026-11-28,16:39:44,N45,Drive Inaccesible,IMG_4883.HEIC,provisional,si,escalones,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG312.jpg,B,Sin fecha,Sin hora,N46,Drive Masomenos,963efddd-f9de-4c6a-83f9-780c77b0e5c7.jpg,provisional,si,vehículo estacionado,Lima Metropolitana,Jesús María,entrenamiento_validacion
+IMG313.jpg,B,Sin fecha,Sin hora,N47,Drive Masomenos,IMG_4801.JPG,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,Miraflores,entrenamiento_validacion
+IMG314.jpg,B,Sin fecha,Sin hora,N48,Drive Masomenos,IMG_4803.JPG,provisional,si,losa levantada o fracturada,Lima Metropolitana,Lince,entrenamiento_validacion
+IMG315.jpg,B,2026-11-25,19:07:53,N49,Drive Masomenos,IMG_4744.HEIC,provisional,si,poste; cartel publicitario; tapa de registro,Lima Metropolitana,San Isidro,entrenamiento_validacion
+IMG316.jpg,B,2026-11-25,19:14:42,N50,Drive Masomenos,IMG_4747.HEIC,provisional,revisar (nocturna),vereda angosta,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG317.jpg,B,2026-11-27,22:26:37,N51,Drive Masomenos,IMG_4830.HEIC,provisional,revisar (nocturna),vehículo estacionado; poste; tapa de registro,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG318.jpg,B,2026-11-27,22:28:41,N52,Drive Masomenos,IMG_4832.HEIC,provisional,si,grietas / superficie deteriorada; desnivel entre losas,Lima Metropolitana,Breña,entrenamiento_validacion
+IMG319.jpg,B,2026-11-27,22:40:36,N53,Drive Masomenos,IMG_4835.HEIC,provisional,si,grietas / superficie deteriorada; maceta,Lima Metropolitana,Pueblo Libre,entrenamiento_validacion
+IMG320.jpg,A,2026-11-25,17:50:05,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.05 PM.jpeg,provisional,si,tapa de registro; rampa,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG321.jpg,A,2026-11-25,17:50:09,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.09 PM.jpeg,provisional,si,poste; rampa,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG322.jpg,A,2026-11-25,17:50:10,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.10 PM (1).jpeg,provisional,si,tapa de registro; rampa,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG323.jpg,A,2026-11-25,17:50:10,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.10 PM.jpeg,provisional,si,tapa de registro; poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG324.jpg,A,2026-11-25,17:50:13,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.13 PM.jpeg,provisional,si,rampa,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG325.jpg,A,2026-11-25,17:50:15,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.15 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG326.jpg,A,2026-11-25,17:50:16,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.16 PM.jpeg,provisional,si,poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG327.jpg,A,2026-11-25,17:50:19,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.19 PM.jpeg,provisional,si,poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG328.jpg,A,2026-11-25,17:50:21,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.50.21 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG329.jpg,A,2026-11-25,17:51:18,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.18 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG330.jpg,B,2026-11-25,17:51:19,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.19 PM.jpeg,provisional,si,tapa de registro; poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG331.jpg,B,2026-11-25,17:51:22,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.22 PM.jpeg,provisional,si,tapa de registro,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG332.jpg,A,2026-11-25,17:51:25,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.25 PM (1).jpeg,provisional,si,poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG333.jpg,A,2026-11-25,17:51:25,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.25 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG334.jpg,B,2026-11-25,17:51:28,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.28 PM.jpeg,provisional,si,tapa de registro; hidrante,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG335.jpg,B,2026-11-25,17:51:30,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.30 PM.jpeg,provisional,si,tapa de registro; poste,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG336.jpg,A,2026-11-25,17:51:32,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.32 PM (1).jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG337.jpg,A,2026-11-25,17:51:32,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.32 PM.jpeg,provisional,si,hidrante,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG338.jpg,A,2026-11-25,17:51:33,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.33 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG339.jpg,C,2026-11-25,17:51:34,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.34 PM.jpeg,provisional,si,árbol / alcorque; grietas / superficie deteriorada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG340.jpg,B,2026-11-25,17:51:36,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.36 PM (1).jpeg,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG341.jpg,B,2026-11-25,17:51:36,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.36 PM.jpeg,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG342.jpg,B,2026-11-25,17:51:37,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.37 PM.jpeg,provisional,si,árbol / alcorque,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG343.jpg,B,2026-11-25,17:51:38,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.38 PM.jpeg,provisional,si,ninguno,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG344.jpg,B,2026-11-25,17:51:39,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.39 PM (1).jpeg,provisional,si,vehículo estacionado; bolardo,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG345.jpg,B,2026-11-25,17:51:39,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.39 PM.jpeg,provisional,si,tapa de alcantarilla,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG346.jpg,B,2026-11-25,17:51:40,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.40 PM.jpeg,provisional,si,árbol / alcorque,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG347.jpg,B,2026-11-25,17:51:48,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.48 PM.jpeg,provisional,si,árbol / alcorque,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG348.jpg,B,2026-11-25,17:51:49,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.49 PM.jpeg,provisional,si,poste; bicicleta; tapa de alcantarilla,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG349.jpg,B,2026-11-25,17:51:50,N54,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-25 at 5.51.50 PM.jpeg,provisional,si,grietas / superficie deteriorada; rampa,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG350.jpg,A,2026-11-27,19:46:11,N55,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 7.46.11 PM.jpeg,provisional,si,tapa de registro; vehículo estacionado,Lima Metropolitana,Breña,prueba
+IMG351.jpg,A,2026-11-27,19:46:13,N55,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 7.46.13 PM.jpeg,provisional,si,tapa de alcantarilla,Lima Metropolitana,Breña,prueba
+IMG352.jpg,A,2026-11-27,19:46:38,N55,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 7.46.38 PM.jpeg,provisional,si,tapa de alcantarilla; rampa,Lima Metropolitana,Breña,prueba
+IMG353.jpg,A,2026-11-27,19:46:59,N55,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 7.46.59 PM.jpeg,provisional,si,vehículo estacionado,Lima Metropolitana,Breña,prueba
+IMG354.jpg,A,2026-11-27,19:47:04,N55,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 7.47.04 PM.jpeg,provisional,si,tapa de registro,Lima Metropolitana,Breña,prueba
+IMG355.jpg,B,2026-11-27,20:01:19,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.19 PM (1).jpeg,provisional,si,vegetación; vereda angosta,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG356.jpg,A,2026-11-27,20:01:19,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.19 PM.jpeg,provisional,si,bolsa de basura; vehículo estacionado,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG357.jpg,A,2026-11-27,20:01:20,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.20 PM.jpeg,provisional,si,desnivel entre losas; rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG358.jpg,A,2026-11-27,20:01:21,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.21 PM.jpeg,provisional,si,tapa de registro,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG359.jpg,B,2026-11-27,20:01:22,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.22 PM (1).jpeg,provisional,si,vegetación; vereda angosta,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG360.jpg,A,2026-11-27,20:01:22,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.22 PM.jpeg,provisional,si,bolsa de basura,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG361.jpg,A,2026-11-27,20:01:41,N56,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 8.01.41 PM.jpeg,provisional,si,rejilla o canaleta de drenaje deteriorada,Lima Metropolitana,San Borja,entrenamiento_validacion
+IMG362.jpg,B,2026-11-27,23:19:41,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.41 PM.jpeg,provisional,si,adoquines sueltos o hundidos; vehículo estacionado; cono de seguridad,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG363.jpg,C,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM (1).jpeg,provisional,si,adoquines sueltos o hundidos; árbol / alcorque,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG364.jpg,C,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM (2).jpeg,provisional,si,adoquines sueltos o hundidos; árbol / alcorque,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG365.jpg,B,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM (3).jpeg,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG366.jpg,B,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM (4).jpeg,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG367.jpg,B,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM (5).jpeg,provisional,si,grietas / superficie deteriorada; cartel publicitario,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG368.jpg,B,2026-11-27,23:19:42,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.42 PM.jpeg,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG369.jpg,C,2026-11-27,23:19:43,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.43 PM (1).jpeg,provisional,si,grietas / superficie deteriorada; cartel publicitario,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG370.jpg,C,2026-11-27,23:19:43,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.43 PM (2).jpeg,provisional,si,grietas / superficie deteriorada,Lima Metropolitana,La Molina,entrenamiento_validacion
+IMG371.jpg,B,2026-11-27,23:19:43,N57,Fotos WhatsApp (mixta),WhatsApp Image 2026-11-27 at 11.19.43 PM.jpeg,provisional,si,parche de concreto / superficie deteriorada,Lima Metropolitana,La Molina,entrenamiento_validacion
