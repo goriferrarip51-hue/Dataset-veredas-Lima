@@ -33,9 +33,9 @@ Link del teachable Machine: https://teachablemachine.withgoogle.com/models/k-_0q
 Para usarlo: 
 - Copia y pega el link en una ventana de google.
 - Dentro de la página, sube una imagen de veredas en Lima metropolitana y verificar la categoría.
-## Limitaciones
-- Las etiquetas son provisionales y están pendientes de validación (kappa de Cohen).
-- La columna `obstaculo_detectado` es descriptiva y no se usa para entrenar.
 
+## Como abrir el prototipo web
+Descargar el archivo: evaluador-de-veredas.html.zip
+Descomprime el archivo y abre el pdf en google. 
 ## Autores
 Grupo N°3 – Universidad de Lima / Inteligencia Artificial Aplicada – 2026
