@@ -28,7 +28,11 @@ Responde: total de fotografías, cantidad por categoría, categoría minoritaria
 imágenes duplicadas y datos faltantes. Proporción por categoría: p_c = n_c / N × 100 %.
 La partición separa ≈ 15 % para prueba, con bloques de captura completos en un solo
 conjunto para evitar fuga de datos.
-
+## Abrir Teachable Machine en su computadora 
+Link del teachable Machine: https://teachablemachine.withgoogle.com/models/k-_0qlEW0/
+Para usarlo: 
+- Copia y pega el link en una ventana de google.
+- Dentro de la página, sube una imagen de veredas en Lima metropolitana y verificar la categoría.
 ## Limitaciones
 - Las etiquetas son provisionales y están pendientes de validación (kappa de Cohen).
 - La columna `obstaculo_detectado` es descriptiva y no se usa para entrenar.
