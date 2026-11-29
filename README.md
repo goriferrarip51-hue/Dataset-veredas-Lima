@@ -20,7 +20,7 @@ A (accesible), B (parcialmente accesible) y C (no accesible).
 3. Ejecuta las celdas en orden (Entorno de ejecución > Ejecutar todo).
 4. Para la partición, descarga también las fotografías desde el enlace de Drive,
    súbelas a Colab y descomprímelas antes de ejecutar el cuaderno de partición.
-
+Código: descargar `Análisis_EDA.ipynb` (botón Raw o Download) y abrirlo en Google Colab.
 Requisitos (opcional, para uso local): `pip install pandas matplotlib numpy scikit-learn pillow`
 
 ## Qué hace el análisis
